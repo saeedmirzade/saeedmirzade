@@ -1,180 +1,304 @@
-<div align="center">
-
-<img src="./assets/hero-banner.svg" width="100%" />
-
-<a href="https://www.hiprax.com" target="_blank">
-  <img src="./assets/typing-tagline.svg" width="620" />
-</a>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" />
-
-## About Me
-
-Experienced Full-Stack Developer since 2022, deeply rooted in the MERN stack and React Native. I specialize in React.js, React Native, Node.js, TypeScript, SCSS, and MongoDB — building robust, scalable, and secure web & mobile applications with a strong focus on performance, maintainability, and clean architecture.
-
-I own the full pipeline end-to-end — from intuitive, high-performance UIs to optimized, secure server-side systems — and thrive in fast-paced environments solving complex problems with efficient code and smart design patterns.
-
-Currently a team member at [Hiprax](https://www.hiprax.com), where I help build and ship production-grade products.
-
-### Open to Collaborate On
-
-▹ Large-scale, high-impact full-stack web & mobile applications
-▹ Backend architecture, API design, and performance tuning
-▹ Frontend & mobile systems with advanced interactivity and UX
-▹ Open-source initiatives and developer tooling
-<img src="./assets/divider.svg" width="100%" />
-
-## Tech Stack
+# `HIPRAX.DEV` — Digital Craft. Engineered.
 
 <div align="center">
 
-<img src="./assets/tech-marquee.svg" width="100%" />
+<img src="./assets/hero-banner.svg" width="100%" alt="Developer hero banner" />
 
-</div>
+<br/>
 
-<img src="./assets/divider.svg" width="100%" />
-
-<div align="center">
-
-## See What I Actually Build
-
-Full case studies, live work experience, and project deep-dives live on my portfolio — not here.
-
-<a href="https://www.hiprax.com" target="_blank">
-  <img src="./assets/cta-button.svg" width="380" />
+<a href="https://www.hiprax.com">
+  <img src="./assets/typing-tagline.svg" width="620" alt="Typing tagline" />
 </a>
 
 <br/><br/>
 
-<img src="./assets/scroll-arrow.svg" height="50" />
+**FULL-STACK ENGINEER · PRODUCT BUILDER · PROBLEM SOLVER**
+
+`REACT` / `NODE.JS` / `TYPESCRIPT` / `MONGODB` / `REACT NATIVE`
+
+<br/>
+
+[ PORTFOLIO ↗ ](https://www.hiprax.com) &nbsp; / &nbsp; [ EXPLORE MY WORK ↓ ](#-selected-work)
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" />
+---
 
 <div align="center">
 
-## Project Screenshots
+`01 — IDENTITY` &nbsp; `02 — CAPABILITIES` &nbsp; `03 — SELECTED WORK`
 
-_A visual walkthrough of shipped products — click a project to expand._
+</div>
+
+# 01 / THE ENGINEER
+
+### I don't just write code. I build systems that make things happen.
+
+I'm a Full-Stack Developer with professional experience since 2022, working across the intersection of **engineering, product thinking, and user experience.**
+
+My playground is the JavaScript ecosystem. My focus is turning complex requirements into production-ready applications that are fast, scalable, maintainable, and genuinely enjoyable to use.
+
+I work across the entire development lifecycle — from shaping an interface and architecting an API to optimizing databases, securing backend systems, and shipping complete products.
+
+Currently building at **[Hiprax](https://www.hiprax.com)**.
+
+<br/>
+
+| ENGINEERING FOCUS | WHAT I BRING |
+|:--|:--|
+| `01` Full-stack systems | End-to-end application development |
+| `02` Backend engineering | APIs, architecture, security & performance |
+| `03` Frontend engineering | Interactive interfaces & responsive experiences |
+| `04` Mobile development | Cross-platform applications with React Native |
+| `05` Engineering quality | Maintainability, clean architecture & optimization |
+
+---
+
+# 02 / THE TOOLKIT
+
+### My weapons of choice.
+
+Not a collection of logos. A stack I use to turn ideas into working software.
+
+**CORE LANGUAGES**
+
+`JavaScript` &nbsp; `TypeScript` &nbsp; `HTML5` &nbsp; `CSS3`
+
+**FRONTEND ENGINEERING**
+
+`React.js` &nbsp; `SCSS` &nbsp; `Responsive UI` &nbsp; `Component Architecture`
+
+**MOBILE ENGINEERING**
+
+`React Native`
+
+**BACKEND ENGINEERING**
+
+`Node.js` &nbsp; `Express.js` &nbsp; `REST APIs`
+
+**DATA & STORAGE**
+
+`MongoDB`
+
+**ENGINEERING PRINCIPLES**
+
+`Clean Architecture` &nbsp; `Performance` &nbsp; `Security` &nbsp; `Scalability`
+
+---
+
+# 03 / SELECTED WORK
+
+### Less talking. More shipping.
+
+A visual archive of applications, interfaces, and products I've worked on.
+
+Each project below contains screenshots from real implementations.
+
+<div align="center">
+
+`12 PROJECT COLLECTIONS` &nbsp; · &nbsp; `VISUAL CASE STUDIES`
 
 </div>
 
 <details open>
-<summary><img src="./assets/project-01.svg" width="100%" /></summary>
+<summary><strong>01 — PROJECT ALPHA / FEATURED</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot33.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot32.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot31.png" width="300" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot33.png" width="30%" />
+  <img src="./images/sceenshot32.png" width="30%" />
+  <img src="./images/sceenshot31.png" width="30%" />
 </p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-02.svg" width="100%" /></summary>
+<summary><strong>02 — PROJECT BRAVO</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot27.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot28.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot29.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot30.png" width="300" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot27.png" width="30%" />
+  <img src="./images/sceenshot28.png" width="30%" />
+  <img src="./images/sceenshot29.png" width="30%" />
+  <img src="./images/sceenshot30.png" width="30%" />
 </p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-03.svg" width="100%" /></summary>
+<summary><strong>03 — PROJECT CHARLIE</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot1.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot2.png" width="300" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot1.png" width="45%" />
+  <img src="./images/sceenshot2.png" width="45%" />
 </p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-04.svg" width="100%" /></summary>
+<summary><strong>04 — PROJECT DELTA</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot3.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot4.png" width="300" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot3.png" width="45%" />
+  <img src="./images/sceenshot4.png" width="45%" />
 </p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-05.svg" width="100%" /></summary>
+<summary><strong>05 — PROJECT ECHO</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot5.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot6.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot7.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot8.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot9.png" width="350" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot5.png" width="30%" />
+  <img src="./images/sceenshot6.png" width="30%" />
+  <img src="./images/sceenshot7.png" width="30%" />
+  <img src="./images/sceenshot8.png" width="30%" />
+  <img src="./images/sceenshot9.png" width="45%" />
 </p>
-</details>
-<details>
-<summary><img src="./assets/project-06.svg" width="100%" /></summary>
-<p align="center">
-  <img src="./images/sceenshot10.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot11.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot12.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot13.png" width="300" style="border-radius:12px; margin:10px;" />
-</p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-07.svg" width="100%" /></summary>
+<summary><strong>06 — PROJECT FOXTROT</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot14.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot15.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot16.png" width="300" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot10.png" width="45%" />
+  <img src="./images/sceenshot11.png" width="45%" />
+  <img src="./images/sceenshot12.png" width="45%" />
+  <img src="./images/sceenshot13.png" width="45%" />
 </p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-08.svg" width="100%" /></summary>
+<summary><strong>07 — PROJECT GOLF</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot18.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot20.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot17.png" width="350" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot14.png" width="30%" />
+  <img src="./images/sceenshot15.png" width="30%" />
+  <img src="./images/sceenshot16.png" width="30%" />
 </p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-09.svg" width="100%" /></summary>
+<summary><strong>08 — PROJECT HOTEL</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot21.png" width="350" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot18.png" width="30%" />
+  <img src="./images/sceenshot20.png" width="30%" />
+  <img src="./images/sceenshot17.png" width="45%" />
 </p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-10.svg" width="100%" /></summary>
+<summary><strong>09 — PROJECT INDIA</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot22.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot23.png" width="300" style="border-radius:12px; margin:10px;" />
-  <img src="./images/sceenshot24.png" width="300" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot21.png" width="60%" />
 </p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-11.svg" width="100%" /></summary>
+<summary><strong>10 — PROJECT JULIET</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot25.png" width="350" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot22.png" width="30%" />
+  <img src="./images/sceenshot23.png" width="30%" />
+  <img src="./images/sceenshot24.png" width="30%" />
 </p>
+
 </details>
 
 <details>
-<summary><img src="./assets/project-12.svg" width="100%" /></summary>
+<summary><strong>11 — PROJECT KILO</strong></summary>
+
+<br/>
+
 <p align="center">
-  <img src="./images/sceenshot26.png" width="350" style="border-radius:12px; margin:10px;" />
+  <img src="./images/sceenshot25.png" width="60%" />
 </p>
+
 </details>
 
-<img src="./assets/divider.svg" width="100%" />
+<details>
+<summary><strong>12 — PROJECT LIMA</strong></summary>
+
+<br/>
+
+<p align="center">
+  <img src="./images/sceenshot26.png" width="60%" />
+</p>
+
+</details>
+
+---
+
+# 04 / THE NEXT BUILD
+
+### Always building. Always refining.
+
+I'm interested in collaborating on projects where engineering meets ambition.
+
+- High-impact full-stack web applications.
+- Scalable backend architectures and API ecosystems.
+- Interactive frontend experiences.
+- Cross-platform mobile applications.
+- Open-source projects and developer tooling.
+
+If you're building something interesting, let's make it happen.
+
+---
 
 <div align="center">
 
-### Want the full story — role history, stack decisions, and case studies?
+<img src="./assets/divider.svg" width="100%" />
+
+<br/>
+
+# LET'S BUILD SOMETHING
+# THAT MATTERS.
+
+**The code is only the beginning.**
+
+<br/>
 
 <a href="https://www.hiprax.com" target="_blank">
-  <img src="./assets/cta-button.svg" width="380" />
+  <img src="./assets/cta-button.svg" width="380" alt="Explore portfolio" />
 </a>
 
+<br/><br/>
+
+<a href="https://www.hiprax.com">PORTFOLIO ↗</a>
+
+<br/><br/>
+
 <img src="./assets/footer-banner.svg" width="100%" />
+
+<sub>DESIGNED BY CURIOSITY. ENGINEERED WITH INTENT.</sub>
+
+<br/>
+
+`© HIPRAX.DEV` &nbsp; · &nbsp; `BUILT TO SHIP`
 
 </div>
