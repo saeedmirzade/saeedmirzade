@@ -38,7 +38,19 @@ Click a project to see its screenshots. Full case studies are on my portfolio.
   <img src="./images/sceenshot31.png" width="300" alt="Project 01 screenshot" />
 </p>
 </details>
+<details>
+<summary>
+  <strong>PROJECT 01 — CLICK TO EXPLORE ↓</strong>
+</summary>
 
+<img src="./assets/project-01.svg" width="100%" alt="Project 01" />
+
+<p align="center">
+  <img src="./images/sceenshot33.png" width="300" />
+  <img src="./images/sceenshot32.png" width="300" />
+  <img src="./images/sceenshot31.png" width="300" />
+</p>
+</details>
 <details>
 <summary><img src="./assets/project-02.svg" width="100%" alt="Project 02" /></summary>
 <p align="center">
