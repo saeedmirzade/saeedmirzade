@@ -1,183 +1,147 @@
-<div align="center">
+<img src="./assets/hero-banner.svg" width="100%" alt="Full-stack developer: web and mobile, from first pixel to database" />
 
-<img src="./assets/hero-core.gif" width="100%" alt="HIPRAX.DEV — Build Beyond" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<br/>
+## About me
 
-<a href="https://www.hiprax.com">
-  <img src="./assets/cta-button.gif" width="600" alt="Enter the portfolio" />
-</a>
+<img src="./assets/terminal.svg" width="100%" alt="developer.ts: a summary of my stack" />
 
-<br/>
+Full-stack developer since 2022, rooted in the **MERN stack** and **React Native**. I work with React.js, React Native, Node.js, TypeScript, SCSS and MongoDB to build robust, scalable and secure web and mobile applications, with a focus on performance, maintainability and clean architecture.
 
-`FULL-STACK ENGINEER` &nbsp; / &nbsp; `PRODUCT BUILDER` &nbsp; / &nbsp; `PROBLEM SOLVER`
+I own the pipeline end to end, from intuitive, fast interfaces to optimized, secure server-side systems. I currently help build and ship production-grade products at **Hiprax**.
 
-</div>
+<img src="./assets/pipeline.svg" width="100%" alt="How a request flows from screen to database and back" />
 
-<img src="./assets/divider-energy.gif" width="100%" alt="" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 01 / THE ENGINEER
+## Tech stack
 
-### I build digital products from first commit to production.
+<img src="./assets/tech-marquee.svg" width="100%" alt="React, React Native, TypeScript, JavaScript, SCSS, HTML5, CSS3, Node.js, Express, MongoDB, REST APIs, Auth, Security, Performance" />
 
-Full-Stack Developer with professional experience since 2022. I work across the JavaScript ecosystem, building web and mobile applications with a focus on performance, maintainability, security, and clean architecture.
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-I own the development lifecycle end-to-end: shaping intuitive interfaces, designing APIs, architecting backend systems, optimizing data flows, and shipping production-ready software.
+## Open to collaborate on
 
-Currently building at **[Hiprax](https://www.hiprax.com)**.
+<img src="./assets/collab.svg" width="100%" alt="Full-stack products, backend architecture, interfaces and UX, open source" />
 
-> **My philosophy:** good engineering is invisible when it works — and unforgettable when it makes something possible.
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<img src="./assets/divider-energy.gif" width="100%" alt="" />
+## Projects
 
-## 02 / CAPABILITIES
-
-| DOMAIN | TOOLKIT |
-|:--|:--|
-| Frontend | React.js · TypeScript · SCSS |
-| Mobile | React Native |
-| Backend | Node.js · Express.js · REST APIs |
-| Data | MongoDB |
-| Engineering | API design · Performance · Security · Clean architecture |
-
-<img src="./assets/tech-marquee.gif" width="100%" alt="Scrolling technology stack" />
-
-<img src="./assets/divider-energy.gif" width="100%" alt="" />
-
-## 03 / SELECTED WORK
-
-### A visual archive of things shipped.
-
-Twelve project collections. Real product screenshots. Open a project to explore the work.
+Click a project to see its screenshots. Full case studies are on my portfolio.
 
 <details open>
 <summary><img src="./assets/project-01.svg" width="100%" alt="Project 01" /></summary>
 <p align="center">
-  <img src="./images/sceenshot33.png" width="30%" />
-  <img src="./images/sceenshot32.png" width="30%" />
-  <img src="./images/sceenshot31.png" width="30%" />
+  <img src="./images/sceenshot33.png" width="300" alt="Project 01 screenshot" />
+  <img src="./images/sceenshot32.png" width="300" alt="Project 01 screenshot" />
+  <img src="./images/sceenshot31.png" width="300" alt="Project 01 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-02.svg" width="100%" alt="Project 02" /></summary>
 <p align="center">
-  <img src="./images/sceenshot27.png" width="30%" />
-  <img src="./images/sceenshot28.png" width="30%" />
-  <img src="./images/sceenshot29.png" width="30%" />
-  <img src="./images/sceenshot30.png" width="30%" />
+  <img src="./images/sceenshot27.png" width="300" alt="Project 02 screenshot" />
+  <img src="./images/sceenshot28.png" width="300" alt="Project 02 screenshot" />
+  <img src="./images/sceenshot29.png" width="300" alt="Project 02 screenshot" />
+  <img src="./images/sceenshot30.png" width="300" alt="Project 02 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-03.svg" width="100%" alt="Project 03" /></summary>
 <p align="center">
-  <img src="./images/sceenshot1.png" width="45%" />
-  <img src="./images/sceenshot2.png" width="45%" />
+  <img src="./images/sceenshot1.png" width="300" alt="Project 03 screenshot" />
+  <img src="./images/sceenshot2.png" width="300" alt="Project 03 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-04.svg" width="100%" alt="Project 04" /></summary>
 <p align="center">
-  <img src="./images/sceenshot3.png" width="45%" />
-  <img src="./images/sceenshot4.png" width="45%" />
+  <img src="./images/sceenshot3.png" width="300" alt="Project 04 screenshot" />
+  <img src="./images/sceenshot4.png" width="300" alt="Project 04 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-05.svg" width="100%" alt="Project 05" /></summary>
 <p align="center">
-  <img src="./images/sceenshot5.png" width="30%" />
-  <img src="./images/sceenshot6.png" width="30%" />
-  <img src="./images/sceenshot7.png" width="30%" />
-  <img src="./images/sceenshot8.png" width="30%" />
-  <img src="./images/sceenshot9.png" width="45%" />
+  <img src="./images/sceenshot5.png" width="300" alt="Project 05 screenshot" />
+  <img src="./images/sceenshot6.png" width="300" alt="Project 05 screenshot" />
+  <img src="./images/sceenshot7.png" width="300" alt="Project 05 screenshot" />
+  <img src="./images/sceenshot8.png" width="300" alt="Project 05 screenshot" />
+  <img src="./images/sceenshot9.png" width="350" alt="Project 05 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-06.svg" width="100%" alt="Project 06" /></summary>
 <p align="center">
-  <img src="./images/sceenshot10.png" width="45%" />
-  <img src="./images/sceenshot11.png" width="45%" />
-  <img src="./images/sceenshot12.png" width="45%" />
-  <img src="./images/sceenshot13.png" width="45%" />
+  <img src="./images/sceenshot10.png" width="300" alt="Project 06 screenshot" />
+  <img src="./images/sceenshot11.png" width="300" alt="Project 06 screenshot" />
+  <img src="./images/sceenshot12.png" width="300" alt="Project 06 screenshot" />
+  <img src="./images/sceenshot13.png" width="300" alt="Project 06 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-07.svg" width="100%" alt="Project 07" /></summary>
 <p align="center">
-  <img src="./images/sceenshot14.png" width="30%" />
-  <img src="./images/sceenshot15.png" width="30%" />
-  <img src="./images/sceenshot16.png" width="30%" />
+  <img src="./images/sceenshot14.png" width="300" alt="Project 07 screenshot" />
+  <img src="./images/sceenshot15.png" width="300" alt="Project 07 screenshot" />
+  <img src="./images/sceenshot16.png" width="300" alt="Project 07 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-08.svg" width="100%" alt="Project 08" /></summary>
 <p align="center">
-  <img src="./images/sceenshot18.png" width="30%" />
-  <img src="./images/sceenshot20.png" width="30%" />
-  <img src="./images/sceenshot17.png" width="45%" />
+  <img src="./images/sceenshot18.png" width="300" alt="Project 08 screenshot" />
+  <img src="./images/sceenshot20.png" width="300" alt="Project 08 screenshot" />
+  <img src="./images/sceenshot17.png" width="350" alt="Project 08 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-09.svg" width="100%" alt="Project 09" /></summary>
 <p align="center">
-  <img src="./images/sceenshot21.png" width="60%" />
+  <img src="./images/sceenshot21.png" width="350" alt="Project 09 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-10.svg" width="100%" alt="Project 10" /></summary>
 <p align="center">
-  <img src="./images/sceenshot22.png" width="30%" />
-  <img src="./images/sceenshot23.png" width="30%" />
-  <img src="./images/sceenshot24.png" width="30%" />
+  <img src="./images/sceenshot22.png" width="300" alt="Project 10 screenshot" />
+  <img src="./images/sceenshot23.png" width="300" alt="Project 10 screenshot" />
+  <img src="./images/sceenshot24.png" width="300" alt="Project 10 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-11.svg" width="100%" alt="Project 11" /></summary>
 <p align="center">
-  <img src="./images/sceenshot25.png" width="60%" />
+  <img src="./images/sceenshot25.png" width="350" alt="Project 11 screenshot" />
 </p>
 </details>
 
 <details>
 <summary><img src="./assets/project-12.svg" width="100%" alt="Project 12" /></summary>
 <p align="center">
-  <img src="./images/sceenshot26.png" width="60%" />
+  <img src="./images/sceenshot26.png" width="350" alt="Project 12 screenshot" />
 </p>
 </details>
 
-<img src="./assets/divider-energy.gif" width="100%" alt="" />
-
-## 04 / OPEN TO WHAT'S NEXT
-
-I'm interested in collaborating on:
-
-- High-impact full-stack web and mobile applications.
-- Backend architecture, API design, and performance engineering.
-- Interactive frontend systems and thoughtful UX.
-- Open-source initiatives and developer tooling.
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
-# HAVE A BIG IDEA?
-## LET'S BUILD IT.
+### Want the role history, stack decisions and case studies?
 
-<a href="https://www.hiprax.com">
-  <img src="./assets/cta-button.gif" width="600" alt="Explore portfolio" />
-</a>
+<a href="https://www.hiprax.com"><img src="./assets/cta-button.svg" width="380" alt="Visit my portfolio" /></a>
 
-<br/>
-
-**[HIPRAX.COM ↗](https://www.hiprax.com)**
-
-<sub>DESIGNED TO THINK DIFFERENT. ENGINEERED TO SHIP.</sub>
+<img src="./assets/footer-banner.svg" width="100%" alt="Let's build something." />
 
 </div>

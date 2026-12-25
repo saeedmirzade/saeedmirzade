@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="100" viewBox="0 0 960 100">
+<rect width="960" height="100" rx="8" fill="#0b0d0e"/>
+<path d="M0 1H960M0 99H960" stroke="#39473d"/>
+<text x="28" y="65" fill="#cdff48" font-family="monospace" font-size="42" font-weight="bold">10</text>
+<text x="112" y="61" fill="#f3f4ed" font-family="Arial,sans-serif" font-size="30" font-weight="bold" letter-spacing="3">PROJECT / ARCHIVE</text>
+<text x="930" y="60" text-anchor="end" fill="#9ba89c" font-family="monospace" font-size="13">HIPRAX.DEV — SELECTED WORK</text>
+<path d="M28 78H932" stroke="#cdff48" stroke-opacity=".5"/>
+</svg>
